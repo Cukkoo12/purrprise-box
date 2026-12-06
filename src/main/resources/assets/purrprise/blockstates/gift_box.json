@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "color=red,facing=north":   { "model": "purrprise:block/gift_box" },
+    "color=red,facing=east":    { "model": "purrprise:block/gift_box", "y": 90 },
+    "color=red,facing=south":   { "model": "purrprise:block/gift_box", "y": 180 },
+    "color=red,facing=west":    { "model": "purrprise:block/gift_box", "y": 270 },
+    "color=pink,facing=north":  { "model": "purrprise:block/gift_box_pink" },
+    "color=pink,facing=east":   { "model": "purrprise:block/gift_box_pink", "y": 90 },
+    "color=pink,facing=south":  { "model": "purrprise:block/gift_box_pink", "y": 180 },
+    "color=pink,facing=west":   { "model": "purrprise:block/gift_box_pink", "y": 270 },
+    "color=blue,facing=north":  { "model": "purrprise:block/gift_box_blue" },
+    "color=blue,facing=east":   { "model": "purrprise:block/gift_box_blue", "y": 90 },
+    "color=blue,facing=south":  { "model": "purrprise:block/gift_box_blue", "y": 180 },
+    "color=blue,facing=west":   { "model": "purrprise:block/gift_box_blue", "y": 270 },
+    "color=black,facing=north": { "model": "purrprise:block/gift_box_black" },
+    "color=black,facing=east":  { "model": "purrprise:block/gift_box_black", "y": 90 },
+    "color=black,facing=south": { "model": "purrprise:block/gift_box_black", "y": 180 },
+    "color=black,facing=west":  { "model": "purrprise:block/gift_box_black", "y": 270 }
+  }
+}

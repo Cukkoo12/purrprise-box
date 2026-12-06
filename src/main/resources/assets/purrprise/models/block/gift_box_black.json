@@ -1,0 +1,9 @@
+{
+  "parent": "purrprise:block/gift_box",
+  "textures": {
+    "particle": "purrprise:block/gift_box_side_black",
+    "side": "purrprise:block/gift_box_side_black",
+    "bottom": "purrprise:block/gift_box_bottom_black",
+    "inside": "purrprise:block/gift_box_inside_black"
+  }
+}

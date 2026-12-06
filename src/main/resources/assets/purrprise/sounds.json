@@ -1,0 +1,19 @@
+{
+  "cat_music": {
+    "subtitle": "subtitles.purrprise.cat_music",
+    "sounds": [
+      {
+        "name": "purrprise:cat_music",
+        "stream": true
+      }
+    ]
+  },
+  "box_pop": {
+    "subtitle": "subtitles.purrprise.box_pop",
+    "sounds": [
+      {
+        "name": "purrprise:box_pop"
+      }
+    ]
+  }
+}

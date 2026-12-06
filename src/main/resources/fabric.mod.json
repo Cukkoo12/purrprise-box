@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "purrprise",
+  "version": "${version}",
+  "name": "Purrprise Box",
+  "description": "A placeable gift box that pops open with dancing kittens and music when right-clicked!",
+  "authors": [
+    "Cukkoo"
+  ],
+  "contact": {
+    "sources": "https://github.com/Cukkoo12"
+  },
+  "license": "MIT",
+  "icon": "assets/purrprise/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cukkoo.purrprise.PurrpriseMod"
+    ],
+    "client": [
+      "com.cukkoo.purrprise.PurrpriseClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

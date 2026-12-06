@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PSP",
+    "PDP",
+    "PPP"
+  ],
+  "key": {
+    "P": { "item": "minecraft:paper" },
+    "S": { "item": "minecraft:string" },
+    "D": { "item": "minecraft:red_dye" }
+  },
+  "result": {
+    "id": "purrprise:gift_box",
+    "count": 1
+  }
+}
